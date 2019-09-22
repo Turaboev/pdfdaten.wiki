@@ -1,0 +1,3 @@
+- Neuer Digital Makerspace: https://ccmjs.github.io/digital-maker-space/
+- Alter Digital Makerspace: https://ccmjs.github.io/digital-maker-space/v1.0.7.html
+- LearningApp Marketplace: https://work-and-study.info/learningapp-marketplace/
